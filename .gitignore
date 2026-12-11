@@ -1,0 +1,24 @@
+# Dataset downloaded from Hugging Face, response files and evaluator outputs
+data/
+inputs/
+results/
+
+# Local configuration, server logs and annotation exports
+.env
+.env.*
+*.log
+error_log
+debug_log.txt
+rebuses-export*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

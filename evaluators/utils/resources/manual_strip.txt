@@ -1,0 +1,4 @@
+# Manual trimming list (evaluation step 2).
+# One string per line, removed as an exact, case-sensitive substring from the
+# first and second readings before normalization, unless nothing would remain.
+# Lines starting with '# ' are comments.

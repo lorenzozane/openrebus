@@ -1,0 +1,2 @@
+# Part of the metric definition (invalid word rate): keep the version pinned.
+pyspellchecker==0.9.0
